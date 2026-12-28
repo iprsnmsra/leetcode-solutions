@@ -4,10 +4,10 @@
 
 **Auto-synced by [GitLeet](https://github.com/iprsnmsra/gitleet) Chrome Extension**
 
-[![Easy](https://img.shields.io/badge/Easy-171-00d084?style=for-the-badge&logo=leetcode&logoColor=white)](leetcode--solutions/tree/main/easy)
-[![Medium](https://img.shields.io/badge/Medium-347-d29922?style=for-the-badge&logo=leetcode&logoColor=white)](leetcode--solutions/tree/main/medium)
-[![Hard](https://img.shields.io/badge/Hard-127-f85149?style=for-the-badge&logo=leetcode&logoColor=white)](leetcode--solutions/tree/main/hard)
-[![Total](https://img.shields.io/badge/Total%20Solved-645-58a6ff?style=for-the-badge)](https://leetcode.com/iprsnmsra)
+[![Easy](https://img.shields.io/badge/Easy-178-00d084?style=for-the-badge&logo=leetcode&logoColor=white)](leetcode--solutions/tree/main/easy)
+[![Medium](https://img.shields.io/badge/Medium-354-d29922?style=for-the-badge&logo=leetcode&logoColor=white)](leetcode--solutions/tree/main/medium)
+[![Hard](https://img.shields.io/badge/Hard-128-f85149?style=for-the-badge&logo=leetcode&logoColor=white)](leetcode--solutions/tree/main/hard)
+[![Total](https://img.shields.io/badge/Total%20Solved-660-58a6ff?style=for-the-badge)](https://leetcode.com/iprsnmsra)
 
 </div>
 
@@ -17,10 +17,10 @@
 
 | Difficulty | Solved |
 |:---|:---:|
-| 🟢 **Easy** | **171** |
-| 🟡 **Medium** | **347** |
-| 🔴 **Hard** | **127** |
-| ⚡ **Total** | **645** |
+| 🟢 **Easy** | **178** |
+| 🟡 **Medium** | **354** |
+| 🔴 **Hard** | **128** |
+| ⚡ **Total** | **660** |
 
 ---
 
@@ -58,7 +58,7 @@ This repository is auto-managed by **[GitLeet](https://github.com/iprsnmsra/gitl
 
 <div align="center">
 
-*Last synced: **December 21, 2026 at 10:34 PM GMT+5:30***
+*Last synced: **December 28, 2026 at 09:41 PM GMT+5:30***
 
 [![Profile](https://img.shields.io/badge/LeetCode-iprsnmsra-FFA116?style=flat&logo=leetcode)](https://leetcode.com/iprsnmsra)
 [![GitHub](https://img.shields.io/badge/GitHub-iprsnmsra-181717?style=flat&logo=github)](https://github.com/iprsnmsra)
